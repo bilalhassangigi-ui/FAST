@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Yelp Hyper Speed",
+  "version": "2.0",
+  "permissions": ["declarativeNetRequest", "scripting", "tabs"],
+  "host_permissions": ["*://*.yelp.com/*", "*://*.yelp.co.uk/*", "*://*/*"],
+  "declarative_net_request": {
+    "rule_resources": [{
+      "id": "ruleset_1",
+      "enabled": true,
+      "path": "rules.json"
+    }]
+  }
+}

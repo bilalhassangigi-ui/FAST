@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "priority": 5000,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "*",
+      "resourceTypes": [
+        "stylesheet",
+        "image", 
+        "font", 
+        "media", 
+        "object", 
+        "ping", 
+        "csp_report",
+        "webbundle"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 5000,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": ".css*|.png*|.jpg*|.jpeg*|.svg*|.gif*",
+      "resourceTypes": ["script", "xmlhttprequest", "other"]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 5005,
+    "action": { "type": "allow" },
+    "condition": {
+      "urlFilter": "*adredir*",
+      "resourceTypes": ["main_frame", "sub_frame", "script", "xmlhttprequest"]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 4500,
+    "action": { "type": "allow" },
+    "condition": {
+      "urlFilter": "*",
+      "resourceTypes": ["main_frame", "script"]
+    }
+  }
+]
